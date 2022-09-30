@@ -5,4 +5,4 @@
  - Mapa de sitio: Login, primer ingreso y rutas posibles como UM (Usuario Medico).
  - Se plantearon tareas y fecha para la próxima reunión.
 
-La reunión se llevo a cado en un servidor de Discord.
+La reunión se llevo a cabo en un servidor de Discord.
