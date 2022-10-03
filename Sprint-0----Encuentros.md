@@ -15,3 +15,16 @@ La reunión se llevo a cabo en un servidor de Discord.
 - Solución de problemas administrativos en el repositorio GitHub.
 
 La reunión se llevo a cabo en un servidor de Discord.
+
+
+#  **Tercer Encuentro Domingo 1-10-22**
+- Finalización de la documentación IEEE830.
+
+- Finalización de Mapa de sitio.
+
+- Finalización de Historias de Usuarios.
+
+- Finalización del Sprint 0.
+
+La reunión se llevo a cabo en un servidor de Discord.
+
