@@ -6,7 +6,7 @@
  - Mapa de sitio: Login, primer ingreso y rutas posibles como UM (Usuario Medico).
  - Se plantearon tareas y fecha para la próxima reunión.
 
-La reunión se llevo a cabo en un servidor de Discord.
+La reunión se llevó a cabo en un servidor de Discord.
 
 
 #  **Segundo Encuentro Sábado 1-10-22**
@@ -14,7 +14,7 @@ La reunión se llevo a cabo en un servidor de Discord.
 
 - Solución de problemas administrativos en el repositorio GitHub.
 
-La reunión se llevo a cabo en un servidor de Discord.
+La reunión se llevó a cabo en un servidor de Discord.
 
 
 #  **Tercer Encuentro Domingo 1-10-22**
@@ -26,7 +26,7 @@ La reunión se llevo a cabo en un servidor de Discord.
 
 - Finalización del Sprint 0.
 
-La reunión se llevo a cabo en un servidor de Discord.
+La reunión se llevó a cabo en un servidor de Discord.
 
 
 # [Restrospective](https://easyretro.io/publicboard/84tCMFPu9lT0fXGOjTSfrloOneB3/6b99e2e6-6f27-4ecc-85c9-f08bc68acd85)
