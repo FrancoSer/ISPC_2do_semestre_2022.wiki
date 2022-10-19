@@ -20,3 +20,5 @@ La reunión se llevó a cabo en un servidor de Discord.
   - Discusión y opiniones respecto al proyecto y como nos encaminamos a nuestra meta.
 
 La reunión se llevó a cabo en un servidor de Discord.
+
+# [Restrospective](https://easyretro.io/publicboard/84tCMFPu9lT0fXGOjTSfrloOneB3/2bbda0a6-d6ce-420d-a7d9-3fc5dafd95a8)
