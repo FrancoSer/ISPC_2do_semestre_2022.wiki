@@ -13,7 +13,7 @@ La reunión se llevó a cabo en un servidor de Discord.
 
 La reunión se llevó a cabo en un servidor de Discord.
 
-#  **Tercero Encuentro Sábado 15-10-22**
+#  **Tercer Encuentro Sábado 15-10-22**
   - Finalización y subida de archivos HTML, CSS y carpeta de contenidos(imágenes).
   - Finalización de Modelo ER.
   - Interpretación de ideas respecto a las US(User Story).
