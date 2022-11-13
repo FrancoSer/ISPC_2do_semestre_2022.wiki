@@ -12,3 +12,13 @@ La reunión se llevó a cabo en un servidor de _Discord_.
  - Inclusión de restricciones para los formularios(con _Javascript_, anteriormente estaban restringidos con HTML de forma "primitiva").
  - Explicación grupal del uso de JS en los formularios.
  - Charla respecto al _hosting_ del sitio web.
+
+La reunión se llevó a cabo en un servidor de _Discord_.
+
+#  **Tercer Encuentro Sábado 12-11-22**
+ - Compra del host y su lanzamiento.
+ - Solución de problemas: HTML y CSS.
+ - Discusión respecto a "ideas futuras" del proyecto.
+ - Discusión respecto trabajos realizados.
+La reunión se llevó a cabo en un servidor de _Discord_.
+
