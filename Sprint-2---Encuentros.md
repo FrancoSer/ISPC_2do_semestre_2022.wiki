@@ -22,3 +22,4 @@ La reunión se llevó a cabo en un servidor de _Discord_.
  - Discusión respecto trabajos realizados.
 La reunión se llevó a cabo en un servidor de _Discord_.
 
+# [Restrospective](https://easyretro.io/publicboard/84tCMFPu9lT0fXGOjTSfrloOneB3/686e5f91-4eb6-41dc-9172-a4d1a7d1c235)
