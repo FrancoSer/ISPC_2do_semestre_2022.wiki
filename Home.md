@@ -1,2 +1,0 @@
-### Bienvenidos a la Wiki de nuestro proyecto ! 
-Somos el **equipo de HCP**, _Historia Clínica Personal_, donde nuestra meta es lograr un fácil acceso a la información medica de cada persona y reducir el tiempo de búsqueda del historial de aquellos que lo requieran, para lograr una atención más rápida y efectiva por parte del equipo de salud. Siempre estamos abiertos a sugerencias e ideas para que juntos logremos mejorar este gran proyecto. Muchas gracias por tu tiempo y te enviamos un maravilloso saludo !
