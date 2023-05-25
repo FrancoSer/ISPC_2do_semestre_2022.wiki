@@ -8,6 +8,7 @@ La reunión se llevó a cabo en un servidor de Discord.
 
 #  **Segundo Encuentro 19/04/2023**
  - Definición del proyecto e-commerce: sistema de suscripción.
+ - Actualización de Kanban en Github con las Issues correspondientes a las nuevas Historias de usuario.
  - Determinación del enfoque comercial. El usuario paciente podrá acceder a una versión paga.
  - División de roles primordiales en el equipo: Frontend y backend.
  - Reorganización del tablero de trabajo para el sprint 0 en Trello.
