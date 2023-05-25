@@ -6,4 +6,9 @@
 
 La reunión se llevó a cabo en un servidor de Discord.
 
-#  **Segundo Encuentro 04/05/2023**
+#  **Segundo Encuentro 07/05/2023**
+ - Frontend: Normalización de versiones Angular y Node.
+ - Backend: Revisión grupal de la base de datos.
+ - Cierre del Sprint 1.
+
+La reunión se llevó a cabo en un servidor de Discord.
