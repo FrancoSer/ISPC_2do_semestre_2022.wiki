@@ -9,3 +9,11 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Verificación de validaciones de registro y login.
  - Conexión definitiva del backend y frontend.
  - Aclaración de los requisitos necesarios para el cliente premium.
+
+La reunión se llevó a cabo en un servidor de Discord.
+
+#  **Tercer Encuentro 02/06/2023**
+ - Definición de los 3 servicios para el Sprint.
+ - Vistas para suscripción y pasarela de pago.
+
+La reunión se llevó a cabo en un servidor de Discord.
