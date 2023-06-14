@@ -12,3 +12,5 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Cierre del Sprint 1.
 
 La reunión se llevó a cabo en un servidor de Discord.
+
+## [Retrospectiva de Sprint](https://easyretro.io/publicboard/zL7836HNf2MivBk70oICmedqNOE3/4ebce6fd-eabc-41a1-bbdb-56fea01bca40)
