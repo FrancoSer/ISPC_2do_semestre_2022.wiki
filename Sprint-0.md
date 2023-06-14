@@ -1,0 +1,1 @@
+[Retrospectiva](https://easyretro.io/publicboard/zL7836HNf2MivBk70oICmedqNOE3/62f7a8d7-d68e-4bea-9b49-aee208e7ad01)
