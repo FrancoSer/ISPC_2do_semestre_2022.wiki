@@ -15,3 +15,5 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Asignación de tareas por parte de cada miembro.
 
 La reunión se llevó a cabo en un servidor de Discord.
+
+## [Retrospectiva de Sprint](https://easyretro.io/publicboard/zL7836HNf2MivBk70oICmedqNOE3/62f7a8d7-d68e-4bea-9b49-aee208e7ad01)
