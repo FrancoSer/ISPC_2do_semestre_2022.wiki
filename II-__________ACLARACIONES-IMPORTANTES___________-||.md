@@ -1,0 +1,1 @@
+- Para verificar las consignas de cada Sprint nos enfocamos en el USUARIO PACIENTE.
