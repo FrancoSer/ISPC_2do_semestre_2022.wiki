@@ -3,6 +3,6 @@
 - Decidimos mantener el mismo Kanban y Trello del año pasado para retomar tareas y actualizarlas a las consignas del corriente.
 
 Links importantes:
-Trello: https://trello.com/invite/b/nIgYCFY4/ATTI7ddcb04f17405c0d7e9576776719f4f776C622F9/organizacion-del-proyecto
-Servidor Discord: https://discord.gg/ph35WQqW
+* Trello: https://trello.com/invite/b/nIgYCFY4/ATTI7ddcb04f17405c0d7e9576776719f4f776C622F9/organizacion-del-proyecto
+* Servidor Discord: https://discord.gg/ph35WQqW
 
