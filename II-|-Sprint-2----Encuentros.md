@@ -17,3 +17,6 @@ La reunión se llevó a cabo en un servidor de Discord.
  - Vistas para suscripción y pasarela de pago.
 
 La reunión se llevó a cabo en un servidor de Discord.
+
+## [Retrospectiva de Sprint](https://drive.google.com/file/d/1iDhzDWXE0wNE_7C3G47OG77Ig7TFW7IZ/view?usp=sharing)
+![Retrospectiva Sprint 2](https://github.com/FrancoSer/ISPC_2do_semestre_2022/assets/106319133/007127f7-62ef-408a-97a8-6686c0cc356e)
