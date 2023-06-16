@@ -12,5 +12,5 @@ La reunión se llevó a cabo en un servidor de Discord.
 
 La reunión se llevó a cabo en un servidor de Discord.
 
-[Retrospectiva de Sprint](https://drive.google.com/file/d/1Ygkzw0Xs9fJAsdDgJsG4jvO6bJO3_GnS/view?usp=sharing)
+## [Retrospectiva de Sprint](https://drive.google.com/file/d/1Ygkzw0Xs9fJAsdDgJsG4jvO6bJO3_GnS/view?usp=sharing)
 ![Retrospectiva Sprint 2](https://github.com/FrancoSer/ISPC_2do_semestre_2022/assets/106319133/8ef254f7-8c74-4fa0-a971-abc3a4c0efbe)
