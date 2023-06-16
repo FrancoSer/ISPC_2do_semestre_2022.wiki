@@ -1,5 +1,5 @@
-- Para cumplir las consignas de cada Sprint nos enfocamos en el USUARIO PACIENTE.
-- A lo largo del cursado varios compañeros dejaron la carrera y solo quedamos 4 integrantes. Por éste motivo y, considerando las exigencias del proyecto, acotamos el proyecto con el objetivo de poder cumplir en tiempo y forma con las pautas del curso.
+- El CRUD completo se realizo sobre el USUARIO PACIENTE.
+- A lo largo del cursado varios compañeros dejaron la carrera y solo quedamos 4 integrantes. Por éste motivo y, considerando que la idea inicial de HCP consta de dos tipos de usuarios, el USUARIO MEDICO abarca únicamente login y registro.
 - Decidimos mantener el mismo Kanban y Trello del año pasado para retomar tareas y actualizarlas a las consignas del corriente.
 
 Links importantes:
